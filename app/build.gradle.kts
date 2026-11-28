@@ -5,14 +5,18 @@ plugins {
 
 android {
     namespace = "dev.allancoding.gospellibrary"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "dev.allancoding.gospellibrary"
         minSdk = 30
-        targetSdk = 36
-        versionCode = 2
-        versionName = "1.1.4"
+        targetSdk = 37
+        versionCode = 3
+        versionName = "1.1.5"
         vectorDrawables {
             useSupportLibrary = true
         }
