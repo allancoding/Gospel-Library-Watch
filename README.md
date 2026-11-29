@@ -1,4 +1,4 @@
-# Gospel Library for WatchOS
+# Gospel Library for Watch
 
 This is a WatchOS app that allows you to read the scriptures on your Android Wear device. It does not require an Android phone to work. It is a standalone app that can be installed directly on your watch.
 
@@ -26,10 +26,6 @@ The scriptures are used from this repository: https://github.com/allancoding/scr
 
 ## Disclaimer
 
-Gospel Library Watch is an independent, free and open-source project and is not affiliated with, sponsored by, or endorsed by The Church of Jesus Christ of Latter-day Saints.
+Gospel Library for Watch is an independent, free and open-source project and is not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints.
 
-The application is intended to provide convenient access to scripture for personal study on Wear OS devices. It is not an official Church application.
-
-Any Church names, trademarks, symbols, artwork, and other intellectual property associated with The Church of Jesus Christ of Latter-day Saints, including the Christus symbol, remain the property of their respective owners. Their appearance or use in connection with this project does not imply affiliation with, authorization from, or endorsement by the Church.
-
-This project does not claim ownership of Church intellectual property.
+Church names, trademarks, symbols, and artwork, including the Christus symbol, remain the property of their respective owners. Their use does not imply Church affiliation or endorsement.
